@@ -2,9 +2,7 @@
 
 This light theme pairs the Flexoki palette with four Stillframe wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Mesa, Atlas, Estuary, Pressroom](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Mesa, Atlas, Estuary, Pressroom](screenshots/gallery.webp)
 
 ## Install
 
